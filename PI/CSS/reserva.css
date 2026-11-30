@@ -1,0 +1,99 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+:root {
+  --areia: #E8DCC8;
+  --marrom-claro: #B99A7C;
+  --marrom-escuro: #493326;
+  --creme: #F7F1E8;
+}
+body{
+    color: #493326;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(73, 51, 38, .94);
+  backdrop-filter: blur(10px);
+  height: 100px;
+}
+
+.logo {
+  color: var(--areia);
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--marrom-claro);
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: var(--areia);
+  text-decoration: none;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: var(--marrom-claro);
+}
+.section{
+    
+  height: 100vh;
+  min-height: 650px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+  color: white;
+}
+
+.background-image{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 1.0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(35, 23, 15, .62);
+    z-index: 1;
+}
