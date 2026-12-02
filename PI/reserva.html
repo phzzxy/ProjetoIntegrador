@@ -4,49 +4,116 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Boteco Dona Dica | Gastronomia e Tradição</title>
+
+    <link rel="stylesheet" href="CSS/reserva.css">
 </head>
 
 <body>
 
     <header>
 
-        <a href="#inicio" class="logo"> <img src="" alt=""></a>
+        <a href="index.html">
+            <img src="IMAGE/Logo de Boteco com Canecas Brindando.png" alt="Boteco Dona Dica" class="logo">
+        </a>
 
         <div class="menu" id="menu">☰</div>
 
         <nav id="navbar">
-
-            <a href="#inicio">Início</a>
-            <a href="#reservas">Reservas</a>
-            <a href="#cardapio">Cardápio</a>
-            <a href="#sobre">Sobre</a>
-            <a href="#feedback">Feedback</a>
-            <a href="#contato">Contato</a>
-
+            <a href="index.html">Início</a>
+            <a href="#reservas" id="cor">Reserva</a>
+            <a href="">Cardápio</a>
+            <a href="index.html">Sobre</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="index.html">Contato</a>
         </nav>
 
     </header>
 
-    <section class="container">
-        <img src="IMAGE/images.jpg" alt="" class="imgPrincipal">
-        <div class="overlay"></div>
-        <div class="DivForm">
-            <form action="#" class="formRes" id="FormRes">
-                <input type="text" placeholder="Digite seu nome" autofocus required>
-                <input type="email" name="email" placeholder="Digite seu email" required>
-                <label for="">Data e Hora</label>
-                <input type="datetime-local" placeholder="" required>
-                <input type="number" placeholder="Quantidade de pessoas" maxlength="2" required>
-                <button type="submit" class="btnReserva" id="btnReserva">Confirme sua Reserva</button>
-                
+    <section class="reserva" id="reservas">
+
+        <div class="reserva-container">
+
+            <div class="reserva-titulo">
+
+                <span>RESERVAS • DONA DICA</span>
+
+                <h1>Faça sua reserva</h1>
+
+                <p>Escolha os detalhes e garanta seu lugar conosco!</p>
+
+            </div>
+
+            <form class="form-reserva">
+
+                <div class="campo">
+                    <label for="nome">Nome completo</label>
+
+                    <input type="text" id="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="campo">
+                    <label for="data">Data da reserva</label>
+
+                    <input type="date" id="data" required>
+                </div>
+
+                <div class="campos-duplos">
+
+                    <div class="campo">
+                        <label for="horario">Horário</label>
+
+                        <select id="horario" required>
+                            <option value="">Selecione</option>
+                            <option>11:00</option>
+                            <option>12:00</option>
+                            <option>13:00</option>
+                            <option>14:00</option>
+                            <option>18:00</option>
+                            <option>19:00</option>
+                            <option>20:00</option>
+                            <option>21:00</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="pessoas">Quantidade de pessoas</label>
+
+                        <select id="pessoas" required>
+                            <option value="">Selecione</option>
+                            <option>1 pessoa</option>
+                            <option>2 pessoas</option>
+                            <option>3 pessoas</option>
+                            <option>4 pessoas</option>
+                            <option>5 pessoas</option>
+                            <option>6 pessoas</option>
+                            <option>7 ou mais pessoas</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="campo">
+                    <label for="observacoes">Observações</label>
+
+                    <textarea id="observacoes" placeholder="Alguma preferência especial?"></textarea>
+                </div>
+
+                <button type="submit" class="btn-reservar">
+                    Continuar reserva
+                    <span>➜</span>
+                </button>
+
+                <p class="aviso">
+                    Sua reserva estará sujeita à disponibilidade de mesas.
+                </p>
 
             </form>
 
         </div>
-        </div>
-    </section>
 
+    </section>
 
 </body>
 

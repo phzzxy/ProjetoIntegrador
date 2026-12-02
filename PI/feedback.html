@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Feedback | Boteco Dona Dica</title>
+
+    <link rel="stylesheet" href="CSS/feedback.css">
+</head>
+
+<body>
+
+    <header>
+
+        <a href="index.html" class="logo">
+            <img src="IMAGE/Logo de Boteco com Canecas Brindando.png"
+                 alt="Logo Boteco Dona Dica">
+        </a>
+
+        <nav id="navbar">
+            <a href="index.html">Início</a>
+            <a href="reserva.html">Reservas</a>
+            <a href="">Cardápio</a>
+            <a href="index.html">Sobre</a>
+            <a href="feedback.html" class="ativo">Feedback</a>
+            <a href="index.html">Contato</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="feedback">
+
+            <div class="titulo">
+                <span></span>
+                <h1>Feedback</h1>
+                <span></span>
+            </div>
+
+            <div class="subtitulo">
+                <h2>Conte para a gente o que achou do nosso Boteco!</h2>
+
+                <p>
+                    Sua opinião é muito importante para continuarmos
+                    oferecendo momentos especiais.
+                </p>
+            </div>
+
+            <form class="formFeedback" id="formFeedback">
+
+                <div class="campo">
+                    <label for="nome">Seu nome</label>
+
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        placeholder="Digite seu nome"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="email">Seu e-mail</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Digite seu e-mail"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="textareaFeedback">Sua avaliação</label>
+
+                    <textarea
+                        name="feedback"
+                        id="textareaFeedback"
+                        placeholder="Conte como foi sua experiência..."
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="btnFeedback">
+                    Enviar Feedback
+                    <span>➜</span>
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
