@@ -14,7 +14,7 @@ window.addEventListener("load", () => {
     }, 1200);
 });
 
-const formReserva = document.querySelector(".form-reserva");
+const formReserva = document.querySelector("form-reserva");
 
 if (formReserva) {
     formReserva.addEventListener("submit", async (e) => {

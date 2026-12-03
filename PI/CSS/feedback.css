@@ -73,13 +73,6 @@ nav a::after {
     transition: .3s;
 }
 
-#CorF {
-  color: var(--marrom-claro);
-  text-decoration: underline;
-  text-underline-offset: 9px;
-  text-decoration-color: var(--creme);
-}
-
 nav a:hover,
 nav a.ativo {
     color: var(--marrom-claro);
