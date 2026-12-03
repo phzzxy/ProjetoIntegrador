@@ -13,23 +13,29 @@
 
 <body>
 
-    <header>
-
-        <a href="index.html" class="logo">
-            <img src="IMAGE/Logo de Boteco com Canecas Brindando.png"
-                 alt="Logo Boteco Dona Dica">
-        </a>
-
-        <nav id="navbar">
-            <a href="index.html">Início</a>
-            <a href="reserva.html">Reservas</a>
-            <a href="">Cardápio</a>
-            <a href="index.html">Sobre</a>
-            <a href="feedback.html" class="ativo">Feedback</a>
-            <a href="index.html">Contato</a>
-        </nav>
-
-    </header>
+     <header>
+ 
+    <a href="index.html">
+        <img src="IMAGE/Logo de Boteco com Canecas Brindando.png"
+             alt="Boteco Dona Dica" class="logo" width="220px">
+    </a>
+ 
+    <div class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false">
+        ☰
+    </div>
+ 
+    <div class="menu-fundo" id="menuFundo"></div>
+ 
+    <nav id="navbar">
+        <a href="../index.html">Início</a>
+        <a href="reserva.html" id="cor">Reserva</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="../index.html">Sobre</a>
+        <a href="feedback.html" id="CorF">Feedback</a>
+        <a href="../index.html">Contato</a>
+    </nav>
+ 
+</header>
 
     <main>
 
@@ -93,10 +99,12 @@
                 </button>
 
             </form>
+            <div id="listaFeedbacks"></div>
 
         </section>
 
     </main>
+    <script src="JS/script.js"></script>
 
 </body>
 </html>
