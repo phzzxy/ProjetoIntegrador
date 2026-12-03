@@ -14,7 +14,6 @@ window.addEventListener("load", () => {
     }, 1200);
 });
 
-<<<<<<< HEAD
 const formReserva = document.querySelector(".form-reserva");
 
 if (formReserva) {
@@ -111,9 +110,6 @@ if (formFeedback) {
 }
 
 
-=======
- 
->>>>>>> d7679f520c6fbcc8cad32402797e329618c55815
 const menu = document.getElementById("menu");
 const navbar = document.getElementById("navbar");
 const menuFundo = document.getElementById("menuFundo");
@@ -159,8 +155,4 @@ document.addEventListener("keydown", (event) => {
         fecharMenu();
     }
 });
-<<<<<<< HEAD
  
-=======
- 
->>>>>>> d7679f520c6fbcc8cad32402797e329618c55815

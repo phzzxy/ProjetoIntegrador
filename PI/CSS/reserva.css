@@ -265,7 +265,6 @@ body.saindo {
     .logo {
         width: 115px;
     }
-<<<<<<< HEAD
 
     #cor{
         color: var(--marrom-claro);
@@ -273,8 +272,6 @@ body.saindo {
         text-underline-offset: 12px;
         text-decoration-color: var(--creme);
     }
-=======
->>>>>>> d7679f520c6fbcc8cad32402797e329618c55815
  
     #menu {
         display: block;
@@ -377,11 +374,6 @@ body.saindo {
         transition-delay: .35s;
     }
  
-<<<<<<< HEAD
-=======
-    /* Reserva */
- 
->>>>>>> d7679f520c6fbcc8cad32402797e329618c55815
     .reserva {
         padding: 30px 15px;
     }
