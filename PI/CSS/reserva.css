@@ -253,7 +253,27 @@ body.saindo {
     }
 }
 
+@media (max-width: 850px) {
+    header{
+        height: 90px;
+        padding: 15px 25px;
+    }
+    .logo{
+        width: 140px;
+    }
+    .reserva{
+        padding: 35px 30px;
+    }
+    .reserva-titulo h1{
+        font-size: 32px;
+    }
+}
+
 @media (max-width: 600px) {
+
+    body, html{
+    overflow-x: hidden;
+    }
  
     header {
         height: 85px;

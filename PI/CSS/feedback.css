@@ -280,7 +280,23 @@ body.saindo {
     }
 }
 
+@media (max-width: 850px) {
+    header{
+        height: 90px;
+        padding: 15px 25px;
+    }
+    .logo{
+        width: 140px;
+    }
+    .feedback{
+        padding: 30px 20px;
+    }
+}
+
 @media (max-width: 600px) {
+    body, html{
+    overflow-x: hidden;
+    }
  
     header {
         height: 85px;
@@ -401,15 +417,12 @@ body.saindo {
         transition-delay: .35s;
     }
  
-    .reserva {
+    .feedback {
         padding: 30px 15px;
     }
  
-    .reserva-container {
-        padding: 25px 20px;
-    }
  
-    .reserva-titulo h1 {
+    .titulo h1 {
         font-size: 28px;
     }
  
@@ -417,7 +430,7 @@ body.saindo {
         grid-template-columns: 1fr;
     }
  
-    .btn-reservar {
+    .btn-feedback {
         width: 100%;
     }
 }
