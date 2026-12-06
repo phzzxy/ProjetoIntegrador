@@ -163,7 +163,7 @@ form.addEventListener('submit', async (e) =>{
 
 const dados = new FormData(form);
 
-const resposta = await fetch('https://formsubmit.co/ajax/guign3107@gmail.com',{
+const resposta = await fetch('https://formsubmit.co/guign3107@gmail.com',{
     method: 'POST',
     headers: {
         'Content-Type': 'application/json',
