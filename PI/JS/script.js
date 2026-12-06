@@ -156,20 +156,3 @@ document.addEventListener("keydown", (event) => {
     }
 });
 
-const form = document.getElementById('form-feedback');
-const msg = document.getElementById('msg-ok');
-
-form.addEventListener('submit', function (e) {
-    e.preventDefault();
-
-
- fetch(form.action, {
-    method: 'POST',
-    body: new FormData(form),
-    headers: { 'Accept': 'application/json'}
- }).then(() => {
-    msg.classList.add("mostrar");
-    form.reset();
-   });
-
-});
