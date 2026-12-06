@@ -251,6 +251,19 @@ textarea:focus {
     color: white;
     transform: translateX(5px);
 }
+#msg-ok{
+    display: none;
+    text-align: center;
+    color: #493326;
+    background: var(--creme);
+    padding: 12px;
+    border-radius: 12px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+#msg-ok.mostrar{
+    display: block;
+}
 
 @keyframes entrarPagina {
     from {

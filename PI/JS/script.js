@@ -155,32 +155,21 @@ document.addEventListener("keydown", (event) => {
         fecharMenu();
     }
 });
- const form = document.getElementById('form-feedback');
 
-form.addEventListener('submit', async (e) =>{
+const form = document.getElementById('form-feedback');
+const msg = document.getElementById('msg-ok');
+
+form.addEventListener('submit', function (e) {
     e.preventDefault();
 
 
-const dados = new FormData(form);
-
-const resposta = await fetch('https://formsubmit.co/guign3107@gmail.com',{
+ fetch(form.action, {
     method: 'POST',
-    headers: {
-        'Content-Type': 'application/json',
-        'Accept': 'application/json'
-    },
-    body: JSON.stringify({
-        nome: dados.get('nome'),
-        email: dados.get('email'),
-        feedback: dados.get('feedback'),
-        _subject: 'Novo feedback do site!'
-    })
-});
-
-if (resposta.ok){
-    document.getElementById('msg-ok').style.display = 'block';
+    body: new FormData(form),
+    headers: { 'Accept': 'application/json'}
+ }).then(() => {
+    msg.classList.add("mostrar");
     form.reset();
-}else {
-    alert('Erro, tente novamente!');
-}
+   });
+
 });
