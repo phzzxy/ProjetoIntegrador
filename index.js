@@ -21,23 +21,33 @@ app.get('/api/reservas', async (req, res) => {
     }
 });
 
+
 app.post('/api/reservas', async (req, res) => {
     try {
-        const { nome, data_reserva, horario, pessoas, observacoes } = req.body;
+        const {
+            nome,
+            email,
+            data_reserva,
+            horario,
+            pessoas,
+            observacoes
+        } = req.body;
 
-        if (!nome || !data_reserva || !horario || !pessoas) {
+        if (!nome || !email || !data_reserva || !horario || !pessoas) {
             return res.status(400).json({
                 mensagem: 'Preencha todos os campos obrigatórios da reserva!'
             });
         }
 
         const sql = `
-            INSERT INTO reservas (nome, data_reserva, horario, pessoas, observacoes)
-            VALUES (?, ?, ?, ?, ?)
+            INSERT INTO reservas
+            (nome, email, data_reserva, horario, pessoas, observacoes)
+            VALUES (?, ?, ?, ?, ?, ?)
         `;
 
         const [resultado] = await conexo.execute(sql, [
             nome.trim(),
+            email.trim().toLowerCase(),
             data_reserva,
             horario,
             pessoas,
@@ -48,11 +58,16 @@ app.post('/api/reservas', async (req, res) => {
             mensagem: 'Reserva realizada com sucesso!',
             id: resultado.insertId
         });
+
     } catch (erro) {
         console.error(erro);
-        res.status(500).json({ mensagem: 'Erro ao salvar reserva.' });
+
+        res.status(500).json({
+            mensagem: 'Erro ao salvar reserva.'
+        });
     }
 });
+
 
 app.get('/api/feedback', async (req, res) => {
     try {

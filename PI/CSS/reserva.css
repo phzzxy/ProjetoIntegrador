@@ -225,6 +225,8 @@ nav a.ativo::after {
     text-align: center;
 }
 
+ 
+
 @keyframes entrarPagina {
     from {
         opacity: 0;
@@ -268,6 +270,7 @@ body.saindo {
         font-size: 32px;
     }
 }
+
 
 @media (max-width: 600px) {
 
