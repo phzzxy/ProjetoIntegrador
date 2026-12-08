@@ -11,33 +11,34 @@
 
     <link rel="stylesheet" href="CSS/reserva.css">
     <link rel="icon" href="IMAGE/Canecas de cerveja brindando.png" type="image/icon">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
 </head>
 
 <body>
 
     <header>
- 
-    <a href="index.html">
-        <img src="IMAGE/Logo de Boteco com Canecas Brindando.png"
-             alt="Boteco Dona Dica" class="logo">
-    </a>
- 
-    <div class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false">
-        ☰
-    </div>
- 
-    <div class="menu-fundo" id="menuFundo"></div>
- 
-    <nav id="navbar">
-        <a href="index.html">Início</a>
-        <a href="reserva.html" id="cor">Reserva</a>
-        <a href="cardapio.html">Cardápio</a>
-        <a href="index.html">Sobre</a>
-        <a href="feedback.html">Feedback</a>
-        <a href="index.html">Contato</a>
-    </nav>
- 
-</header>
+
+        <a href="index.html">
+            <img src="IMAGE/Logo de Boteco com Canecas Brindando.png" alt="Boteco Dona Dica" class="logo">
+        </a>
+
+        <div class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false">
+            ☰
+        </div>
+
+        <div class="menu-fundo" id="menuFundo"></div>
+
+        <nav id="navbar">
+            <a href="index.html">Início</a>
+            <a href="reserva.html" id="cor">Reservas</a>
+            <a href="cardapio.html">Cardápio</a>
+            <a href="index.html">Sobre</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="index.html">Contato</a>
+        </nav>
+
+    </header>
 
     <section class="reserva" id="reservas">
 
@@ -59,6 +60,11 @@
                     <label for="nome">Nome completo</label>
 
                     <input type="text" id="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">Seu e-mail</label>
+                    <input type="email" id="email" placeholder="Digite seu e-mail" required>
                 </div>
 
                 <div class="campo">
