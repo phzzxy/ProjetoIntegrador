@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#3b1d12">
+    <meta name="description" content="Confira o cardápio do Boteco Dona Dica: pratos, porções, bebidas e sobremesas.">
+    <title>Cardápio | Boteco Dona Dica</title>
+    <link rel="stylesheet" href="CSS/cardapio.css">
+    <link rel="icon" href="IMAGE/Canecas de cerveja brindando.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="topo">
+        <a class="marca" href="index.html" aria-label="Boteco Dona Dica, página inicial">
+            <img src="IMAGE/Logo de Boteco com Canecas Brindando.png" alt="Boteco Dona Dica desde 1947">
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="menu-overlay" id="menuOverlay"></div>
+
+        <nav class="navegacao" id="navegacao" aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="cardapio.html" class="ativo">Cardápio</a>
+            <a href="reserva.html">Reservas</a>
+            <a href="index.html#sobre">Sobre</a>
+            <a href="feedback.html">Avaliações</a>
+            <a href="index.html#contato">Contato</a>
+        </nav>
+
+        <a class="botao-reserva topo-reserva" href="reserva.html">
+            <i class="fa-regular fa-calendar-check"></i> Reservar mesa
+        </a>
+    </header>
+
+    <main>
+
+        <section class="destaque">
+            <div class="destaque-foto" role="img" aria-label="Prato de carne com acompanhamentos"></div>
+            <div class="destaque-sombra"></div>
+
+            <div class="destaque-conteudo">
+                <span class="sobretitulo">SABOR • TRADIÇÃO • DESDE 1947</span>
+                <p class="nosso">Nosso</p>
+                <h1>Cardápio</h1>
+                <span class="risco-dourado"></span>
+                <p class="chamada">Sabor, tradição e o melhor<br>do boteco em um só lugar!</p>
+
+                <a href="#pratos" class="botao-destaque">
+                    Conheça nossas opções <i class="fa-solid fa-arrow-down"></i>
+                </a>
+            </div>
+
+            <div class="selo-copo">
+                <i class="fa-solid fa-beer-mug-empty"></i>
+                <span>Desde<br>1947</span>
+            </div>
+        </section>
+
+        <nav class="categorias" aria-label="Categorias do cardápio">
+            <a class="categoria-link selecionada" href="#pratos">
+                <i class="fa-solid fa-utensils"></i> Pratos
+            </a>
+            <a class="categoria-link" href="#porcoes">
+                <i class="fa-solid fa-bowl-food"></i> Porções
+            </a>
+            <a class="categoria-link" href="#bebidas">
+                <i class="fa-solid fa-glass-water"></i> Bebidas
+            </a>
+            <a class="categoria-link" href="#sobremesas">
+                <i class="fa-solid fa-cake-candles"></i> Sobremesas
+            </a>
+        </nav>
+
+        <section class="pratos secao-cardapio" id="pratos">
+
+            <div class="conteudo-secao">
+                <div class="titulo-secao">
+                    <div>
+                        <i class="fa-solid fa-utensils"></i>
+                        <h2>Pratos</h2>
+                    </div>
+                    <span></span>
+                </div>
+
+                <p class="descricao-secao">
+                    Feitos com carinho, do nosso jeito!
+                </p>
+
+                <div class="lista-produtos">
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Picanha na Chapa</h3>
+                            <p>Picanha suculenta, servida na chapa.</p>
+                        </div>
+                        <strong>R$ 89,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Filé à Parmegiana</h3>
+                            <p>Filé, molho de tomate e queijo gratinado.</p>
+                        </div>
+                        <strong>R$ 79,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Parmegiana de Frango</h3>
+                            <p>Frango empanado, molho especial e queijo.</p>
+                        </div>
+                        <strong>R$ 69,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Contra-filé Acebolado</h3>
+                            <p>Contra-filé grelhado com cebola na chapa.</p>
+                        </div>
+                        <strong>R$ 74,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Frango à Passarinho</h3>
+                            <p>Crocante por fora, macio por dentro.</p>
+                        </div>
+                        <strong>R$ 59,90</strong>
+                    </article>
+
+                </div>
+            </div>
+
+            <div class="foto-prato">
+                <img src="IMAGE/cardapio-pratos.jpg.jpg" alt="Pratos do Boteco Dona Dica">
+                <span>O sabor da tradição</span>
+            </div>
+
+        </section>
+
+        <section class="duas-colunas">
+
+            <article class="mini-secao secao-cardapio" id="porcoes">
+
+                <div class="titulo-secao">
+                    <div>
+                        <i class="fa-solid fa-bowl-food"></i>
+                        <h2>Porções</h2>
+                    </div>
+                    <span></span>
+                </div>
+
+                <p class="descricao-secao">
+                    Opções especiais para compartilhar.
+                </p>
+
+                <div class="lista-simples">
+
+                    <div class="item-simples">
+                        <span>Batata Frita</span>
+                        <strong>R$ 39,90</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <span>Calabresa Acebolada</span>
+                        <strong>R$ 44,90</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <span>Frango à Passarinho</span>
+                        <strong>R$ 49,90</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <span>Bolinho de Carne</span>
+                        <strong>R$ 39,90</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <span>Polenta Frita</span>
+                        <strong>R$ 34,90</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <span>Mix de Porções</span>
+                        <strong>R$ 69,90</strong>
+                    </div>
+
+                </div>
+
+                <img class="decoracao-porcao" src="IMAGE/cardapio-porcoes.jpg.jpg" alt="Porções servidas no Boteco Dona Dica">
+
+            </article>
+
+            <article class="mini-secao secao-cardapio" id="bebidas">
+
+                <div class="titulo-secao">
+                    <div>
+                        <i class="fa-solid fa-glass-water"></i>
+                        <h2>Bebidas</h2>
+                    </div>
+                    <span></span>
+                </div>
+
+                <p class="descricao-secao">
+                    Uma seleção para acompanhar sua experiência.
+                </p>
+
+                <div class="lista-simples">
+
+                    <div class="item-simples">
+                        <span>Refrigerantes</span>
+                        <strong>R$ 7,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <span>Sucos Naturais</span>
+                        <strong>R$ 9,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <span>Limonada da Casa</span>
+                        <strong>R$ 10,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <span>Água Mineral</span>
+                        <strong>R$ 5,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <span>Água com Gás</span>
+                        <strong>R$ 6,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <span>Soda Italiana</span>
+                        <strong>R$ 14,00</strong>
+                    </div>
+
+                </div>
+
+                <img class="decoracao-bebida" src="IMAGE/cardapio-bebidas.jpg.jpg" alt="Bebidas do Boteco Dona Dica">
+
+            </article>
+
+        </section>
+
+        <section class="sobremesas secao-cardapio" id="sobremesas">
+
+            <div class="conteudo-secao">
+
+                <div class="titulo-secao">
+                    <div>
+                        <i class="fa-solid fa-cake-candles"></i>
+                        <h2>Sobremesas</h2>
+                    </div>
+                    <span></span>
+                </div>
+
+                <p class="descricao-secao">
+                    Finalize sua experiência com nossas delícias.
+                </p>
+
+                <div class="lista-produtos">
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Pudim da Casa</h3>
+                            <p>Receita tradicional, com calda de caramelo.</p>
+                        </div>
+                        <strong>R$ 14,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Doce de Leite</h3>
+                            <p>Doce cremoso para adoçar o momento.</p>
+                        </div>
+                        <strong>R$ 12,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Frutas da Estação</h3>
+                            <p>Seleção de frutas frescas.</p>
+                        </div>
+                        <strong>R$ 11,90</strong>
+                    </article>
+
+                </div>
+
+            </div>
+
+            <img src="IMAGE/cardapio-sobremesas.jpg.jpg" alt="Sobremesas do Boteco Dona Dica">
+
+        </section>
+
+        <aside class="convite-reserva">
+            <img src="IMAGE/Canecas de cerveja brindando.png" alt="Canecas de cerveja brindando">
+
+            <div>
+                <h2>Aproveite o melhor do Boteco Dona Dica!</h2>
+                <p>Faça já sua reserva e venha viver essa experiência.</p>
+            </div>
+
+            <a href="reserva.html" class="botao-reserva">
+                <i class="fa-regular fa-calendar-check"></i> Reservar mesa
+            </a>
+        </aside>
+
+    </main>
+
+    <footer class="rodape">
+
+        <div>
+            <img src="IMAGE/Logo de Boteco com Canecas Brindando.png" alt="Boteco Dona Dica">
+            <p>Sabor, tradição e momentos especiais.</p>
+            <small>© 2026 Boteco Dona Dica. Todos os direitos reservados.</small>
+        </div>
+
+        <div class="redes">
+            <a href="https://www.instagram.com/botecodonadica/" target="_blank" rel="noopener">
+                <i class="fa-brands fa-instagram"></i> Instagram
+            </a>
+
+            <a href="https://www.facebook.com/botecodonadica/" target="_blank" rel="noopener">
+                <i class="fa-brands fa-facebook"></i> Facebook
+            </a>
+
+            <a href="index.html#contato">
+                <i class="fa-solid fa-phone"></i> Contato
+            </a>
+        </div>
+
+    </footer>
+
+    <script src="JS/cardapio.js"></script>
+
+</body>
+</html>
