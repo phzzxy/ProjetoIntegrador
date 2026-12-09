@@ -28,12 +28,6 @@ async function carregarFeedbacks() {
 
         listaFeedbacks.innerHTML = "";
 
-        feedbacks.forEach((item) => {
-            const card = document.createElement("div");
-            card.style.cssText = "background:#1e1e1e;color:#fff;padding:12px;margin-top:12px;border-radius:8px;";
-            card.innerHTML = `<strong>${item.nome}</strong><p style="margin-top:6px;">${item.feedback}</p>`;
-            listaFeedbacks.appendChild(card);
-        });
     } catch (erro) {
         console.error("Erro ao carregar feedbacks:", erro);
     }

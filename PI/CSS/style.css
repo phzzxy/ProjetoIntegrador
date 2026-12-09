@@ -21,7 +21,7 @@
 }
 
 body {
-  font-family: 'Montserrat', sans-serif;
+  font-family: Georgia, 'Times New Roman', Times, serif;
   background: var(--creme);
   color: var(--marrom-escuro);
 }
