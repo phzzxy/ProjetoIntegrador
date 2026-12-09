@@ -427,6 +427,7 @@ button {
     grid-template-columns: 1fr 1fr;
     gap: 25px;
     margin: 0 5% 30px;
+    
 }
 
 .mini-secao {
@@ -469,6 +470,9 @@ button {
 .item-simples strong {
     font-size: 14px;
 }
+.item-simples h3{
+    color: var(--creme);
+}
 
 .decoracao-bebida,
 .decoracao-porcao {
@@ -488,6 +492,33 @@ button {
 .mini-secao:hover .decoracao-porcao {
     opacity: .75;
     transform: scale(1.04);
+}
+.porcao {
+    margin: 0 5% 30px;
+    display: grid;
+    grid-template-columns: 1fr .85fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.porcao > img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform .7s ease;
+}
+
+.porcao > img:hover {
+    transform: scale(1.03);
+}
+
+.porcao .item-cardapio {
+    padding: 10px 0;
+}
+
+.porcao .item-cardapio h3 {
+    font-size: 17px;
 }
 
 .sobremesas {
@@ -904,7 +935,8 @@ body.saindo {
     }
 
     .pratos,
-    .sobremesas {
+    .sobremesas,
+    .porcao {
         margin-inline: 3%;
         padding: 22px 18px;
     }
