@@ -305,7 +305,7 @@ button {
     scroll-margin-top: 25px;
 }
 
-.pratos {
+.pratos,.hamburguer,.sobremesas{
     margin: 0 5% 30px;
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -490,14 +490,6 @@ button {
     transform: scale(1.04);
 }
 
-.sobremesas {
-    margin: 0 5% 30px;
-    display: grid;
-    grid-template-columns: 1fr .85fr;
-    gap: 35px;
-    align-items: center;
-}
-
 .sobremesas > img {
     width: 100%;
     height: 400px;
@@ -518,48 +510,26 @@ button {
     font-size: 17px;
 }
 .hamburguer {
-    margin: 0 5% 30px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 35px;
-    align-items: center;
-   
+  display: flex;
+  flex-wrap: wrap;
+  gap: 35px;
+  align-items: center;
 }
+
+.hamburguer > .conteudo-secao {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+
 .foto-hamburguer {
-    height: 600px;
-    position: relative;
-    overflow: hidden;
-    border-radius: 15px;
+  flex: 1 1 300px;
+  min-width: 0;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 15px;
 }
- 
-.foto-hamburguer img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform .7s ease;
-}
- 
-.foto-hamburguer:hover img {
-    transform: scale(1.05);
-}
- 
-.foto-hamburguer::after {
-    content: "";
-    position: absolute;
-    inset: 45% 0 0;
-    background: linear-gradient(transparent, rgba(30, 17, 10, .7));
-}
- 
-.foto-hamburguer span {
-    position: absolute;
-    z-index: 1;
-    right: 25px;
-    bottom: 20px;
-    color: white;
-    font-size: 27px;
-    font-style: italic;
-    text-align: right;
-}
+
 
 .convite-reserva {
     margin: 35px 5%;
@@ -712,6 +682,7 @@ body.saindo {
     .topo {
         height: 85px;
         padding: 12px 5%;
+       
     }
 
     .marca {
@@ -810,7 +781,7 @@ body.saindo {
         display: none;
     }
 
-    .categorias {
+    .categoria {
         justify-content: flex-start;
         flex-wrap: nowrap;
         overflow-x: auto;
@@ -826,7 +797,11 @@ body.saindo {
         flex: 0 0 auto;
     }
 
-    .pratos {
+    .secao-cardapio{
+        margin-inline: 16px;
+    }
+
+    .pratos,.sobremesas {
         grid-template-columns: 1fr;
         margin-inline: 4%;
         padding: 25px;
@@ -841,14 +816,13 @@ body.saindo {
         margin-inline: 4%;
     }
 
-    .sobremesas {
-        grid-template-columns: 1fr;
-        margin-inline: 4%;
-    }
+ 
 
     .sobremesas > img {
-        height: 280px;
+        height: 300px;
     }
+
+
 
     .convite-reserva {
         flex-wrap: wrap;
@@ -904,7 +878,8 @@ body.saindo {
     }
 
     .pratos,
-    .sobremesas {
+    .sobremesas,
+    .hamburguer {
         margin-inline: 3%;
         padding: 22px 18px;
     }
@@ -938,6 +913,9 @@ body.saindo {
     }
 
     .foto-prato {
+        height: 230px;
+    }
+    .foto-hamburguer{
         height: 230px;
     }
 
@@ -1004,6 +982,8 @@ body.saindo {
         gap: 13px;
     }
 }
+
+
 
 @media (prefers-reduced-motion: reduce) {
     *,
