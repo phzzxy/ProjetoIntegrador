@@ -10,10 +10,11 @@
     --marrom-claro: #B99A7C;
     --marrom-escuro: #5A321F;
     --creme: #F2D9AE;
+    --branco: #F7F1E8;
 }
 
 body {
-    background-color: var(--creme);
+    background-color: var(--areia);
     opacity: 0;
     animation: entrarPagina 0.7s ease forwards;
     font-family: Georgia, 'Times New Roman', Times, serif;

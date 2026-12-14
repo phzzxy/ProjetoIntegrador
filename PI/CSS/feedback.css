@@ -13,7 +13,7 @@
 }
 
 body {
-    background-color: var(--creme);
+    background-color: var(--areia);
     opacity: 0;
     animation: entrarPagina 0.7s ease forwards;
     font-family: Georgia, 'Times New Roman', Times, serif;

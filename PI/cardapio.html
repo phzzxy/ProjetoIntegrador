@@ -30,6 +30,8 @@
 
         <div class="menu-overlay" id="menuOverlay"></div>
 
+  
+
         <nav class="navegacao" id="navegacao" aria-label="Navegação principal">
             <a href="index.html">Início</a>
             <a href="reserva.html">Reservas</a>
@@ -38,10 +40,6 @@
             <a href="feedback.html">Feedback</a>
             <a href="index.html#contato">Contato</a>
         </nav>
-
-        <a class="botao-reserva topo-reserva" href="reserva.html">
-            <i class="fa-regular fa-calendar-check"></i> Reservar mesa
-        </a>
     </header>
 
     <main>
@@ -73,7 +71,7 @@
                 <i class="fa-solid fa-utensils"></i> Pratos
             </a>
             <a class="categoria-link" href="#porcao" >
-                <i class="fa-solid fa-bowl-food"></i> Porções
+                <i class="fa-solid fa-drumstick-bite"></i> Porções
             </a>
             <a class="categoria-link" href="#bebidas" >
                 <i class="fa-solid fa-glass-water"></i> Bebidas
@@ -82,7 +80,7 @@
             <i class="fa-solid fa-cake-candles"></i> Sobremesas
             </a>
             <a class="categoria-link" href="#hamburguer" >
-                <i class="fa-solid fa-cake-candles"></i> Hambúrgueres
+                <i class="fa-solid fa-burger"></i> Hambúrgueres
             </a>
         </nav>
 
@@ -237,70 +235,70 @@
 
                     <div class="item-simples">
                         <h3>Mojito</h3>
-                        <strong>R$ 7,00</strong>
+                        <strong>R$ 32,00</strong>
                     </div>
 
                     <div class="item-simples">
                         <h3>Carajillo</h3>
                         
-                        <strong>R$ 7,00</strong>
+                        <strong>R$ 35,00</strong>
                     </div>
 
                     <div class="item-simples">
                         <h3>Moscow Mule</h3> 
-                        <strong>R$ 9,00</strong>
+                        <strong>R$ 35,00</strong>
                     </div>
 
                     <div class="item-simples">
                         <h3>Aperol Spritz</h3>
-                        <strong>R$ 9,00</strong>
+                        <strong>R$ 35,00</strong>
                     </div>
 
                     <div class="item-simples">
                         <h3>Cosmopolitan</h3>
-                        <strong>R$ 10,00</strong>
+                        <strong>R$ 35,00</strong>
                     </div>
 
                     <div class="item-simples">
                         <h3>Negroni</h3>
-                        <strong>R$ 12,00</strong>
+                        <strong>R$ 37,00</strong>
                     </div>
 
                     <div class="item-simples">
                         <h3>Margarita</h3>
-                        <strong>R$ 18,00</strong>
+                        <strong>R$ 33,00</strong>
                     </div>
                     <div class="item-simples">
                         <h3>Boulevardier</h3>
-                        <strong>R$ 18,00</strong>
+                        <strong>R$ 37,00</strong>
                     </div>
                     <div class="item-simples">
                         <h3>Fitzgerald</h3>
-                        <strong>R$ 18,00</strong>
+                        <strong>R$ 37,00</strong>
                     </div>
                     <div class="item-simples">
                         <h3>Bloody Mary</h3>
-                        <strong>R$ 18,00</strong>
+                        <strong>R$ 30,00</strong>
                     </div>
                     <div class="item-simples">
                         <h3>Clericot</h3>
-                        <strong>R$ 18,00</strong>
+                        <strong>R$ 36,00</strong>
                     </div>
                     <div class="item-simples">
                         <h3>Sex On The Beach</h3>
-                        <strong>R$ 18,00</strong>
+                        <strong>R$ 35,00</strong>
                     </div>
                     <div class="item-simples">
                         <h3>Whiskey Sour</h3>
-                        <strong>R$ 18,00</strong>
+                        <strong>R$ 42,00</strong>
                     </div>
                     <div class="item-simples">
                         <h3>Dona Dica Spritz</h3> 
-                        <strong>R$ 18,00</strong>
+                        <strong>R$ 39,00</strong>
                     </div>
                     <div class="item-simples">
                         <h3>NY Sour</h3>
-                        <strong>R$ 18,00</strong>
+                        <strong>R$ 38,00</strong>
                     </div>
 
                     <div class="titulo-secao">
@@ -489,7 +487,7 @@
 
                 </div>
 
-                <img class="decoracao-bebida" src="IMAGE/Mídia.jpg" alt="Bebidas do Boteco Dona Dica">
+                <img class="decoracao-bebida" src="IMAGE/suco.jpg" alt="Bebidas do Boteco Dona Dica">
 
             </article>
          
@@ -599,7 +597,9 @@
 
             </div>
 
-            <img src="IMAGE/porcoes.png" alt="Porções do Boteco Dona Dica">
+            <div class="foto-porcao">
+               <img  src="IMAGE/porcoes.png" alt="Porções do Boteco Dona Dica">
+            </div>
 
         </section>
 
@@ -839,7 +839,6 @@
 
             <div class="foto-hamburguer">
                 <img src="IMAGE/hamburguer.png" alt="Hambúrgueres do Boteco Dona Dica">
-
             </div>
         </section>
 
@@ -859,28 +858,41 @@
 
     </main>
 
-    <footer class="rodape">
+    <footer id="contato">
+        <div class="footer-info">
+            <h2>Boteco Dona Dica</h2>
+            <p data-pt="Sabor, tradição e momentos especiais." data-en="Flavor, tradition and special moments.">
 
-        <div>
-            <img src="IMAGE/Logo de Boteco com Canecas Brindando.png" alt="Boteco Dona Dica">
-            <p>Sabor, tradição e momentos especiais.</p>
-            <small>© 2026 Boteco Dona Dica. Todos os direitos reservados.</small>
+                Sabor, tradição e momentos especiais.
+
+            </p>
+            <p data-pt="© 2026 Boteco Dona Dica. Todos os direitos reservados."
+                data-en="© 2026 Boteco Dona Dica. All rights reserved.">
+
+                © 2026 Boteco Dona Dica. Todos os direitos reservados.
+
+            </p>
         </div>
+        <div class="redes-sociais">
+            <a href="https://www.instagram.com/botecodonadica/" target="_blank">
 
-        <div class="redes">
-            <a href="https://www.instagram.com/botecodonadica/" target="_blank" rel="noopener">
-                <i class="fa-brands fa-instagram"></i> Instagram
+                <i class="fa-brands fa-instagram"></i>
+
+                <span>Instagram</span>
             </a>
+            <a href="https://www.facebook.com/botecodonadica/" target="_blank">
 
-            <a href="https://www.facebook.com/botecodonadica/" target="_blank" rel="noopener">
-                <i class="fa-brands fa-facebook"></i> Facebook
+                <i class="fa-brands fa-facebook"></i>
+
+                <span>Facebook</span>
             </a>
+            <a href="https://wa.me/55SEUNUMERO" target="_blank">
 
-            <a href="index.html#contato">
-                <i class="fa-solid fa-phone"></i> Contato
+                <i class="fa-brands fa-whatsapp"></i>
+
+                <span>WhatsApp</span>
             </a>
         </div>
-
     </footer>
 
     <script src="JS/cardapio.js"></script>
