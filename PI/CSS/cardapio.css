@@ -14,8 +14,6 @@
     --branco: #F7F1E8;
     --dourado: #C49A59;
     --creme2: #E8DCC8;
-    --marrom: #493326;
-    --marrom2: #5A321F;
     --serif: Georgia, 'Times New Roman', serif;
 }
 
@@ -25,7 +23,7 @@ html {
 }
 
 body {
-    background: var(--branco);
+    background: var(--creme2);
     color: var(--marrom-escuro);
     font-family: Georgia, 'Times New Roman', serif;
     overflow-x: hidden;
@@ -257,7 +255,7 @@ button {
     flex-wrap: wrap;
     gap: 15px;
     padding: 30px 5%;
-    background: var(--branco);
+    background: var(--creme2);
 }
 
 .categoria-link {
