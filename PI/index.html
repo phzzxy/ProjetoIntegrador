@@ -24,33 +24,47 @@
 
 <body>
 
+    <!-- Início do código VLibras -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+    <!-- Fim do código VLibras -->
+
+
+
     <div class="loader">
         <div class="spinner"></div>
         <p>Carregando...</p>
     </div>
 
     <header>
- 
-    <a href="index.html">
-        <img src="IMAGE/Logo de Boteco com Canecas Brindando.png"
-             alt="Boteco Dona Dica" class="logo">
-    </a>
- 
-    <div class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false">
-        ☰
-    </div>
- 
-    <div class="menu-fundo" id="menuFundo"></div>
- 
-    <nav id="navbar">
-        <a href="#inicio">Início</a>
-        <a href="reserva.html" id="cor" target="_blank">Reserva</a>
-        <a href="cardapio.html" target="_blank">Cardápio</a>
-        <a href="#sobre">Sobre</a>
-        <a href="#contato">Contato</a>
-    </nav>
- 
-</header>
+
+        <a href="index.html">
+            <img src="IMAGE/Logo de Boteco com Canecas Brindando.png" alt="Boteco Dona Dica" class="logo">
+        </a>
+
+        <div class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false">
+            ☰
+        </div>
+
+        <div class="menu-fundo" id="menuFundo"></div>
+
+        <nav id="navbar">
+            <a href="#inicio">Início</a>
+            <a href="reserva.html" id="cor" target="_blank">Reserva</a>
+            <a href="cardapio.html" target="_blank">Cardápio</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+    </header>
 
     <section class="hero" id="inicio">
         <img src="IMAGE/Restaurante Dona Dica Aconchegante em Movimento.png" class="background-image"
@@ -64,9 +78,9 @@
             </span>
             <h1>Boteco<br>Dona Dica</h1>
             <p>
-    Mais que um restaurante, um lugar para compartilhar
-    momentos especiais e sabores inesquecíveis.
-</p>
+                Mais que um restaurante, um lugar para compartilhar
+                momentos especiais e sabores inesquecíveis.
+            </p>
             <div class="hero-buttons">
 
                 <a href="reserva.html" class="btn btn-primary" target="_blank">

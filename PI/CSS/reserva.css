@@ -13,6 +13,11 @@
     --branco: #F7F1E8;
 }
 
+
+div[vw] {
+  z-index: 9999 !important;
+}
+
 body {
     background-color: var(--areia);
     opacity: 0;

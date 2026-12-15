@@ -22,6 +22,11 @@ html {
     scroll-padding-top: 25px;
 }
 
+div[vw] {
+  z-index: 9999 !important;
+}
+
+
 body {
     background: var(--creme2);
     color: var(--marrom-escuro);
