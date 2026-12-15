@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#3b1d12">
+    <meta name="description" content="Confira o cardápio do Boteco Dona Dica: pratos, porções, bebidas e sobremesas.">
+    <title>Cardápio | Boteco Dona Dica</title>
+    <link rel="stylesheet" href="CSS/cardapio.css">
+    <link rel="icon" href="IMAGE/Canecas de cerveja brindando.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="topo">
+        <a class="marca" href="index.html" aria-label="Boteco Dona Dica, página inicial">
+            <img src="IMAGE/Logo de Boteco com Canecas Brindando.png" alt="Boteco Dona Dica desde 1947">
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="menu-overlay" id="menuOverlay"></div>
+
+  
+
+        <nav class="navegacao" id="navegacao" aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="reserva.html">Reservas</a>
+            <a href="cardapio.html" class="ativo">Cardápio</a>
+            <a href="index.html#sobre">Sobre</a>
+            <a href="index.html#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="destaque">
+            <div class="destaque-foto" role="img" aria-label="Prato de carne com acompanhamentos"></div>
+            <div class="destaque-sombra"></div>
+
+            <div class="destaque-conteudo">
+                <span class="sobretitulo">SABOR • TRADIÇÃO • DESDE 1947</span>
+                <p class="nosso">Nosso</p>
+                <h1>Cardápio</h1>
+                <span class="risco-dourado"></span>
+                <p class="chamada">Sabor, tradição e o melhor<br>do boteco em um só lugar!</p>
+
+                <a href="#pratos" class="botao-destaque">
+                    Conheça nossas opções <i class="fa-solid fa-arrow-down"></i>
+                </a>
+            </div>
+
+            <div class="selo-copo">
+                <i class="fa-solid fa-beer-mug-empty"></i>
+                <span>Desde<br>1947</span>
+            </div>
+        </section>
+
+        <nav class="categorias" aria-label="Categorias do cardápio">
+            <a class="categoria-link selecionada" href="#pratos" >
+                <i class="fa-solid fa-utensils"></i> Pratos
+            </a>
+            <a class="categoria-link" href="#porcao" >
+                <i class="fa-solid fa-drumstick-bite"></i> Porções
+            </a>
+            <a class="categoria-link" href="#bebidas" >
+                <i class="fa-solid fa-glass-water"></i> Bebidas
+            </a>
+            <a class="categoria-link" href="#sobremesas" >
+            <i class="fa-solid fa-cake-candles"></i> Sobremesas
+            </a>
+            <a class="categoria-link" href="#hamburguer" >
+                <i class="fa-solid fa-burger"></i> Hambúrgueres
+            </a>
+        </nav>
+
+        <section class="pratos secao-cardapio" id="pratos">
+
+            <div class="conteudo-secao">
+                <div class="titulo-secao">
+                    <div>
+                        <i class="fa-solid fa-utensils"></i>
+                        <h2>Pratos</h2>
+                    </div>
+                    <span></span>
+                </div>
+
+                <p class="descricao-secao">
+                    Feitos com carinho, do nosso jeito!
+                </p>
+
+                <div class="lista-produtos">
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Filé de Frango Grelhado</h3>
+                        </div>
+                        <strong>R$ 41,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Omelete</h3>
+                            <p>2 ovos, 2 fatias de presunto e 2 fatias de queijo prato</p>
+                        </div>
+                        <strong>R$ 41,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Bisteca Suína</h3>
+                        </div>
+                        <strong>R$ 41,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Filé de Tilápia Grelhada</h3>
+                        </div>
+                        <strong>R$ 56,50</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Bife de Chorizo Grelhado</h3>
+                        </div>
+                        <strong>R$ 59,50</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Bife de Chorizo à Cavalo</h3>
+                            <p>2 ovos na chapa</p>
+                        </div>
+                        <strong>R$ 63,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Filé Mignon Grelhado</h3>
+                        </div>
+                        <strong>R$ 85,90</strong>
+                    </article>
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Filé Mignon á Cavalo</h3>
+                            <p>2 ovos na chapa</p>
+                        </div>
+                        <strong>R$ 59,50</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Picanha Steak Grelhada</h3>
+                        </div>
+                        <strong>R$ 92,50</strong>
+                    </article>
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Contra-filé Acebolado</h3>
+                        </div>
+                        <strong>R$ 74,90</strong>
+                    </article>
+                    <p>Todos os pratos acima acompanhm Arroz, Feijão, Fritas e Salada Simples</p>
+
+                    <div class="titulo-secao">
+                        <div>
+                            <i class="fa-solid fa-utensils"></i>
+                            <h2>Parmegianas</h2>
+                        </div>
+                        <span></span>
+                    </div>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Beringela à Parmegiana</h3>
+                        </div>
+                        <strong>R$ 44,50</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Filé de Frango à Parmegiana</h3>
+                        </div>
+                        <strong>R$ 58,90</strong>
+                    </article>
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Filé Mignon à Parmegiana</h3>
+                        </div>
+                        <strong>R$ 89,90</strong>
+                    </article>
+
+                    <p>Todas as Parmegianas acompanham arroz e sua escolha entre Fritas ou Salada Simples</p>
+
+
+
+                </div>
+            </div>
+
+            <div class="foto-prato">
+                <img src="IMAGE/pratos.png" alt="Pratos do Boteco Dona Dica">
+                <span>O sabor da tradição</span>
+            </div>
+
+        </section>
+
+        <section class="duas-colunas">
+
+            <article class="mini-secao secao-cardapio" id="bebidas">
+
+                <div class="titulo-secao">
+                    <div>
+                        <i class="fa-solid fa-glass-water"></i>
+                        <h2>Drinks Especiais</h2>
+                    </div>
+                    <span></span>
+                </div>
+
+                <p class="descricao-secao">
+                    Uma seleção para acompanhar sua experiência.
+                </p>
+
+                <div class="lista-simples">
+
+                    <div class="item-simples">
+                        <h3>Mojito</h3>
+                        <strong>R$ 32,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Carajillo</h3>
+                        
+                        <strong>R$ 35,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Moscow Mule</h3> 
+                        <strong>R$ 35,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Aperol Spritz</h3>
+                        <strong>R$ 35,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Cosmopolitan</h3>
+                        <strong>R$ 35,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Negroni</h3>
+                        <strong>R$ 37,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Margarita</h3>
+                        <strong>R$ 33,00</strong>
+                    </div>
+                    <div class="item-simples">
+                        <h3>Boulevardier</h3>
+                        <strong>R$ 37,00</strong>
+                    </div>
+                    <div class="item-simples">
+                        <h3>Fitzgerald</h3>
+                        <strong>R$ 37,00</strong>
+                    </div>
+                    <div class="item-simples">
+                        <h3>Bloody Mary</h3>
+                        <strong>R$ 30,00</strong>
+                    </div>
+                    <div class="item-simples">
+                        <h3>Clericot</h3>
+                        <strong>R$ 36,00</strong>
+                    </div>
+                    <div class="item-simples">
+                        <h3>Sex On The Beach</h3>
+                        <strong>R$ 35,00</strong>
+                    </div>
+                    <div class="item-simples">
+                        <h3>Whiskey Sour</h3>
+                        <strong>R$ 42,00</strong>
+                    </div>
+                    <div class="item-simples">
+                        <h3>Dona Dica Spritz</h3> 
+                        <strong>R$ 39,00</strong>
+                    </div>
+                    <div class="item-simples">
+                        <h3>NY Sour</h3>
+                        <strong>R$ 38,00</strong>
+                    </div>
+
+                    <div class="titulo-secao">
+                        <div>
+                            <i class="fa-solid fa-bowl-food"></i>
+                            <h2>Drinks Sem Álcool</h2>
+                        </div>
+                        <span></span>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Moscow Mule</h3>
+                        <strong>R$ 21,90</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Blood Mary Temperado</h3>
+                        <strong>R$ 21,90</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Mojito</h3>
+                        <strong>R$ 21,90</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Soda Italiana Artesanal</h3>
+                        <strong>R$ 21,90</strong>
+                    </div>
+
+                    
+
+                    
+
+
+
+                </div>
+
+                <img class="decoracao-bebida" src="IMAGE/drink.png" alt="Drinks do Boteco Dona Dica">
+
+            </article>
+
+
+
+            <article class="mini-secao secao-cardapio" id="bebidas">
+
+                <div class="titulo-secao">
+                    <div>
+                        <i class="fa-solid fa-glass-water"></i>
+                        <h2>Bebidas Sem Álcool</h2>
+                    </div>
+                    <span></span>
+                </div>
+
+                <p class="descricao-secao">
+                    Uma seleção para acompanhar sua experiência
+                </p>
+
+                <div class="lista-simples">
+
+                    <div class="item-simples">
+                        <h3>Água Mineral</h3>
+                        <strong>R$ 7,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Água Gaseificada</h3>
+                        <strong>R$ 7,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Água Tônica</h3>
+                        <strong>R$ 9,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Suco Del Valle</h3>
+                        <strong>R$ 9,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>H2O</h3>
+                        <strong>R$ 10,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Gatorade</h3>
+                        <strong>R$ 12,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Red Bull</h3>
+                        <strong>R$ 18,00</strong>
+                    </div>
+
+                    <div class="titulo-secao">
+                        <div>
+                            <i class="fa-solid fa-bowl-food"></i>
+                            <h2>Sucos</h2>
+                        </div>
+                        <span></span>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Fruta ou Polpa</h3>
+                        <strong>R$ 13,90</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Com Leite</h3>
+                        <strong>R$ 15,90</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Açaí c/ água</h3>
+                        <strong>R$ 18,90</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Açaí c/ leite</h3>
+                        <strong>R$ 20,90</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Acréscimo de Uma Fruta</h3>
+                        <strong>R$ 4,00</strong>
+                    </div>
+
+                    <div class="titulo-secao">
+                        <div>
+                            <i class="fa-solid fa-bowl-food"></i>
+                            <h2>Chá Gelado</h2>
+                        </div>
+                        <span></span>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Hibisco e Limão</h3>
+                        <strong>R$ 17,90</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Maracujá, Capim Santo e Gengibre</h3>
+                        <strong>R$ 17,90</strong>
+                    </div>
+
+                    <div class="titulo-secao">
+                        <div>
+                            <i class="fa-solid fa-bowl-food"></i>
+                            <h2>Detox</h2>
+                        </div>
+                        <span></span>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Por do Sol</h3>
+                        <p>(Laranja, Beterraba e Cenoura)</h3>
+                        <strong>R$ 18,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Brisa do Ceará</h3>
+                        <p>(Abacaxi, Hostelã, Água de Coco e Limão)</h3>
+                        <strong>R$ 18,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Sertão Verde</h3>
+                        <p>(Couve, Limão e Água de Coco)</h3>
+                        <strong>R$ 18,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Fogo do Sertão</h3>
+                        <p>(Laranja, Cenoura, Limão e Gengibre)</h3>
+                        <strong>R$ 18,00</strong>
+                    </div>
+
+                    <div class="item-simples">
+                        <h3>Energia da Serra</h3>
+                        <p>(Couve, Gengibre e Limão)</p>
+                        <strong>R$ 18,00</strong>
+                    </div>
+
+
+
+                </div>
+
+                <img class="decoracao-bebida" src="IMAGE/suco.jpg" alt="Bebidas do Boteco Dona Dica">
+
+            </article>
+         
+        </section>
+        <section class="porcao secao-cardapio" id="porcao">
+
+            <div class="conteudo-secao">
+
+                <div class="titulo-secao">
+                    <div>
+                        <i class="fa-solid fa-cake-candles"></i>
+                        <h2>Porções</h2>
+                    </div>
+                    <span></span>
+                </div>
+
+
+                <div class="lista-produtos">
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Batata Frita</h3>
+                        </div>
+                        <strong>R$ 49,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Frango Frito</h3>
+                        </div>
+                        <strong>R$ 66,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Salame</h3>
+                        </div>
+                        <strong>R$ 51,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Iscas de Tilápia à Milanesa</h3>
+                        </div>
+                        <strong>R$ 71,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Iscas de Frango à Milanesa</h3>
+                        </div>
+                        <strong>R$ 62,50</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Calabresa Acebolada</h3>
+                        </div>
+                        <strong>R$ 60,00</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Iscas de Baby Beef</h3>
+                        </div>
+                        <strong>R$ 98,60</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Mandioca Frita</h3>
+                        </div>
+                        <strong>R$ 49,90</strong>
+                    </article>
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Picanha Steak</h3>
+                        </div>
+                        <strong>R$ 199,00</strong>
+                    </article>
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Carne Seca Desfiada com Mandioca Frita</h3>
+                        </div>
+                        <strong>R$ 98,90</strong>
+                    </article>
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Provolone à Milanesa</h3>
+                        </div>
+                        <strong>R$ 65,00</strong>
+                    </article>
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Tábua de Frios</h3>
+                        </div>
+                        <strong>R$ 94,50</strong>
+                    </article>
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Torresmo de Rolo</h3>
+                        </div>
+                        <strong>R$ 74,90</strong>
+                    </article>
+
+                </div>
+
+            </div>
+
+            <div class="foto-porcao">
+               <img  src="IMAGE/porcoes.png" alt="Porções do Boteco Dona Dica">
+            </div>
+
+        </section>
+
+        <section class="sobremesas secao-cardapio" id="sobremesas">
+
+            <div class="conteudo-secao">
+
+                <div class="titulo-secao">
+                    <div>
+                        <i class="fa-solid fa-cake-candles"></i>
+                        <h2>Sobremesas</h2>
+                    </div>
+                    <span></span>
+                </div>
+
+                <p class="descricao-secao">
+                    Finalize sua experiência com nossas delícias.
+                </p>
+
+                <div class="lista-produtos">
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Pudim de Leite</h3>
+                        </div>
+                        <strong>R$ 21,00</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Açaí 130g na Taça com Farofa de Paçoca</h3>
+                        </div>
+                        <strong>R$ 16,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Açaí 300g na Taça com Banana ou Morango</h3>
+                        </div>
+                        <strong>R$ 30,00</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Abacaxi 230g em Pedaços com Raspas de Limão</h3>
+                        </div>
+                        <strong>R$ 16,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Mamão Formosa 230g em Pedaços</h3>
+                        </div>
+                        <strong>R$ 16,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Petit Gateau com uma Bola de Sorvete de Baunilha</h3>
+                        </div>
+                        <strong>R$ 29,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Cocadade Forno com uma Bola de Sorvete de Baunilha</h3>
+                        </div>
+                        <strong>R$ 36,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Uma Bola de Sorvete de Baunilha com Brownie em Pedaços</h3>
+                        </div>
+                        <strong>R$ 36,90</strong>
+                    </article>
+
+                </div>
+
+            </div>
+
+            <img src="IMAGE/sobremesa.png" alt="Sobremesas do Boteco Dona Dica">
+
+        </section>
+
+
+        <section class="hamburguer secao-cardapio" id="hamburguer">
+
+            <div class="conteudo-secao">
+                <div class="titulo-secao">
+                    <div>
+                        <i class="fa-solid fa-utensils"></i>
+                        <h2>hambúrgueres</h2>
+                    </div>
+                    <span></span>
+                </div>
+
+                <p class="descricao-secao">
+                    Prove nossos deliciosos Lanches!
+                </p>
+
+                <div class="lista-produtos">
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Cheese Burguer</h3>
+                            <p>Fraldinha 150g, queijo e maionese</p>
+                        </div>
+                        <strong>R$ 45,90</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Cheese Egg</h3>
+                            <p>Fraldinha 150g, ovo, queijo e maionese</p>
+                        </div>
+                        <strong>R$ 47,50</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Cheese Bacon</h3>
+                            <p>Fraldinha 150g, bacon, queijo e maionese</p>
+                        </div>
+                        <strong>R$ 48,50</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Cheese Salada</h3>
+                            <p>Fraldinha 150g, queijo, alface, tomate e maionese</p>
+                        </div>
+                        <strong>R$ 48,50</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Cheese Tudo</h3>
+                            <p>Fraldinha 150g, presunto, ovo, bacon, queijo, alface, tomate e maionese</p>
+                        </div>
+                        <strong>R$ 54,50</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Duplo Dona Dica</h3>
+                            <p>Duplo de fraldinha 150g, queijo e maionese</p>
+                        </div>
+                        <strong>R$ 63,50</strong>
+                    </article>
+
+                    <p>Acompanha Batatas Fritas? R$ 13,50</p>
+
+                    <div class="titulo-secao">
+                        <div>
+                            <i class="fa-solid fa-utensils"></i>
+                            <h2>Churrasco na Baguete</h2>
+                        </div>
+                        <span></span>
+                    </div>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Chorizo Grelhado</h3>
+                        </div>
+                        <strong>R$ 39,00</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Filé de Frango</h3>
+                        </div>
+                        <strong>R$ 36,50</strong>
+                    </article>
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Calabresa</h3>
+                        </div>
+                        <strong>R$ 34,50</strong>
+                    </article>
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Picanha Steak 200g</h3>
+                        </div>
+                        <strong>R$ 72,00</strong>
+                    </article>
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Paillard de Filé Mignon</h3>
+                        </div>
+                        <strong>R$ 56,90</strong>
+                    </article>
+
+                    <p>Todos acompanham Queijo e Vinagrete</p>
+                    <div class="titulo-secao">
+                        <div>
+                            <i class="fa-solid fa-utensils"></i>
+                            <h2>Adicionais</h2>
+                        </div>
+                        <span></span>
+                    </div>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Duas Fatias de Bacon</h3>
+                        </div>
+                        <strong>R$ 10,00</strong>
+                    </article>
+
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Requeijão</h3>
+                        </div>
+                        <strong>R$ 7,50</strong>
+                    </article>
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Duas Fatias de Queijo Branco</h3>
+                        </div>
+                        <strong>R$ 9,90</strong>
+                    </article>
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Duas Fatias de Queijo Prato</h3>
+                        </div>
+                        <strong>R$ 8,50</strong>
+                    </article>
+                    <article class="item-cardapio">
+                        <div>
+                            <h3>Duas Fatias de Presunto</h3>
+                        </div>
+                        <strong>R$ 7,50</strong>
+                    </article>
+
+                </div>
+            </div>
+
+            <div class="foto-hamburguer">
+                <img src="IMAGE/hamburguer.png" alt="Hambúrgueres do Boteco Dona Dica">
+            </div>
+        </section>
+
+
+        <aside class="convite-reserva">
+            <img src="IMAGE/Canecas de cerveja brindando.png" alt="Canecas de cerveja brindando">
+
+            <div>
+                <h2>Aproveite o melhor do Boteco Dona Dica!</h2>
+                <p>Faça já sua reserva e venha viver essa experiência.</p>
+            </div>
+
+            <a href="reserva.html" class="botao-reserva">
+                <i class="fa-regular fa-calendar-check"></i> Reservar mesa
+            </a>
+        </aside>
+
+    </main>
+
+    <footer id="contato">
+        <div class="footer-info">
+            <h2>Boteco Dona Dica</h2>
+            <p data-pt="Sabor, tradição e momentos especiais." data-en="Flavor, tradition and special moments.">
+
+                Sabor, tradição e momentos especiais.
+
+            </p>
+            <p data-pt="© 2026 Boteco Dona Dica. Todos os direitos reservados."
+                data-en="© 2026 Boteco Dona Dica. All rights reserved.">
+
+                © 2026 Boteco Dona Dica. Todos os direitos reservados.
+
+            </p>
+        </div>
+        <div class="redes-sociais">
+            <a href="https://www.instagram.com/botecodonadica/" target="_blank">
+
+                <i class="fa-brands fa-instagram"></i>
+
+                <span>Instagram</span>
+            </a>
+            <a href="https://www.facebook.com/botecodonadica/" target="_blank">
+
+                <i class="fa-brands fa-facebook"></i>
+
+                <span>Facebook</span>
+            </a>
+            <a href="https://wa.me/55SEUNUMERO" target="_blank">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                <span>WhatsApp</span>
+            </a>
+        </div>
+    </footer>
+
+    <script src="JS/cardapio.js"></script>
+
+</body>
