@@ -11,6 +11,7 @@
     --marrom-escuro: #5A321F;
     --creme: #F2D9AE;
     --branco: #F7F1E8;
+    --creme2: #E8DCC8;
 }
 
 
@@ -19,7 +20,7 @@ div[vw] {
 }
 
 body {
-    background-color: var(--areia);
+    background-color: var(--creme2);
     opacity: 0;
     animation: entrarPagina 0.7s ease forwards;
     font-family: Georgia, 'Times New Roman', Times, serif;
