@@ -80,6 +80,7 @@ if (formReserva) {
         const horario = document.getElementById("horario").value;
         const pessoas = document.getElementById("pessoas").value;
         const observacoes = document.getElementById("observacoes").value;
+        const aviso = document.getElementById("aviso")
 
         try {
             const resposta = await fetch("/api/reservas", {
@@ -108,7 +109,10 @@ if (formReserva) {
                         pessoas,
                         observacoes: observacoes || "Nenhuma"
                     });
-                    alert("Reserva confirmada! Os detalhes também foram enviados para o seu e-mail.");
+                    console.log("Reserva confirmada! Os detalhes também foram enviados para o seu e-mail.");
+                    aviso.style.display = "block"
+                    aviso.style.color = "#C49A59"
+                    aviso.style.fontSize = "16px"
                 } catch (erroEmail) {
                     console.error("A reserva foi salva, mas o e-mail não pôde ser enviado:", erroEmail);
                     alert("Reserva salva com sucesso! Não foi possível enviar o e-mail de confirmação.");
